@@ -1,3 +1,5 @@
+Disable altWebUI options, then use the below nginx config.
+
 ```nginx
 server {
   server_name qb-old.example.com;
