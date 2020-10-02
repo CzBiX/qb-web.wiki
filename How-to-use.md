@@ -9,7 +9,7 @@ Access-Control-Allow-Origin: https://czbix.github.io
 
 ![](https://github.com/CzBiX/qb-web/blob/master/screenshot/CORS-settings.png?raw=true)
 
-2. Open https://czbix.github.io/qb-web/ to use.
+2. Open https://czbix.github.io/qb-web/, input your QB URL to use.
 
 ## Use local version
 See: [INSTALL.md](https://github.com/CzBiX/qb-web/blob/master/INSTALL.md)
