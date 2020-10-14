@@ -17,7 +17,7 @@ server {
     root /var/www/qb-web/public/;
   }
 
-  location /api {
+  location /api/ {
     include proxy_params;
     proxy_pass http://localhost:8080;
   }
