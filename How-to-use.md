@@ -1,4 +1,6 @@
-## Use online version(not working, see #83)
+## Use online version
+**not working**, see [#83](https://github.com/CzBiX/qb-web/issues/83)
+
 NOTE: required HTTPS access for QB.
 
 1. Set CORS headers in QB settings
